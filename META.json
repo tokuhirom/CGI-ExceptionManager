@@ -4,13 +4,13 @@
       "Tokuhiro Matsuno <tokuhirom@gmail.com>"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.10, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
-      "version" : 2
+      "version" : "2"
    },
    "name" : "CGI-ExceptionManager",
    "no_index" : {
@@ -61,18 +61,19 @@
       "homepage" : "https://github.com/tokuhirom/CGI-ExceptionManager",
       "repository" : {
          "type" : "git",
-         "url" : "git://github.com/tokuhirom/CGI-ExceptionManager.git",
+         "url" : "https://github.com/tokuhirom/CGI-ExceptionManager.git",
          "web" : "https://github.com/tokuhirom/CGI-ExceptionManager"
       }
    },
-   "version" : "0.07",
+   "version" : "0.08",
    "x_contributors" : [
+      "Claude <noreply@anthropic.com>",
       "Neil Bowers <neil@bowers.com>",
       "drry <drry@d0d07461-0603-4401-acd4-de1884942a52>",
       "kazuho <kazuho@d0d07461-0603-4401-acd4-de1884942a52>",
       "tokuhirom <tokuhirom@d0d07461-0603-4401-acd4-de1884942a52>",
       "yappo <yappo@d0d07461-0603-4401-acd4-de1884942a52>"
    ],
-   "x_serialization_backend" : "JSON::PP version 4.02",
+   "x_serialization_backend" : "JSON::PP version 4.16",
    "x_static_install" : 1
 }

@@ -2,6 +2,8 @@ Revision history for Perl module CGI::ExceptionManager
 
 {{$NEXT}}
 
+0.08 2026-12-13T12:20:50Z
+
     - Fixed a test failure on perl 5.45.x in t/04_nested.t. (#3, #4)
     - Fixed an unescaped left brace in a regex in t/02_err.t, which newer
       perls complain about. (#2)
