@@ -20,7 +20,7 @@ Install dependencies and run the tests:
     cpanm --installdeps .
     prove -l t
 
-The minimum supported perl is 5.8 (see `cpanfile`); do not use newer
+The minimum supported perl is 5.8.1 (see `cpanfile`); do not use newer
 syntax or core features in `lib/`.
 
 ## Tests
