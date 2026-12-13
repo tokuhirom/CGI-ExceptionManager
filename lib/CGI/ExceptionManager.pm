@@ -1,7 +1,7 @@
 package CGI::ExceptionManager;
 use strict;
 use warnings;
-use 5.00800;
+use 5.008001;
 our $VERSION = '0.07';
 
 sub detach { die bless [@_], 'CGI::ExceptionManager::Exception' }
