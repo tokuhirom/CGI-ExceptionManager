@@ -35,4 +35,8 @@ syntax or core features in `lib/`.
 - Write PR titles, descriptions, commit messages and review comments in
   English.
 - Keep each PR focused on a single change.
+- Every PR must add an entry describing its change to `Changes`, under the
+  `{{$NEXT}}` heading (Minilla replaces it with the version at release).
+  Mention user-visible changes, test fixes and packaging/CI changes alike,
+  and reference the issue/PR number where there is one.
 - CI runs on GitHub Actions; make sure it passes.
