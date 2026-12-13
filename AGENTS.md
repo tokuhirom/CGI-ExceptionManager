@@ -35,8 +35,11 @@ syntax or core features in `lib/`.
 - Write PR titles, descriptions, commit messages and review comments in
   English.
 - Keep each PR focused on a single change.
-- Every PR must add an entry describing its change to `Changes`, under the
-  `{{$NEXT}}` heading (Minilla replaces it with the version at release).
-  Mention user-visible changes, test fixes and packaging/CI changes alike,
-  and reference the issue/PR number where there is one.
+- When a PR changes something that matters to users of the module, add an
+  entry to `Changes` under the `{{$NEXT}}` heading (Minilla replaces it with
+  the version at release), referencing the issue/PR number where there is
+  one. This includes behaviour changes, bug fixes, changed prerequisites or
+  minimum perl version, and test fixes that affect installing from CPAN.
+- Do not add `Changes` entries for repository-only changes that users never
+  see, such as CI configuration, AGENTS.md or other developer docs.
 - CI runs on GitHub Actions; make sure it passes.
