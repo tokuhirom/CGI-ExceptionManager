@@ -9,7 +9,6 @@ Revision history for Perl module CGI::ExceptionManager
     - Declared the minimum perl version as 5.008001 to match the generated
       Build.PL, fixing xt/minilla/minimum_version.t. (#7)
     - Added AGENTS.md. (#5)
-    - Replaced Travis CI with GitHub Actions. (#6)
 
 0.07 2020-05-10T12:30:01Z
 
