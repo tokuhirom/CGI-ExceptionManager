@@ -1,4 +1,4 @@
-requires 'perl' => '5.008001';
+requires 'perl' => '5.024';
 
 build_requires 'Test::More' => '0.98';
 build_requires 'IO::Scalar' => '2.113';
